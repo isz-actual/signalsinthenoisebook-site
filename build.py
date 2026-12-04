@@ -116,6 +116,14 @@ def page(path, title, desc, body, schema=(), og_img="fdq8kmXa78ZPRx8HYiVwNlec.pn
 <meta name="google-site-verification" content="ZD7Lgbj8P5iiE5sdUAJoBw2l1GXL9pqMvQju1SX5XOY">
 <meta name="theme-color" content="#ffffff">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1H02ENP5EV"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
+gtag('js',new Date());gtag('config','G-1H02ENP5EV');
+document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href^="http"]');if(!a||a.host===location.host)return;
+var h=a.href,ev=h.indexOf('books2read.com')>-1?'buy_click':(h.indexOf('shop.isz.one')>-1?'signed_copy_click':'outbound_click');
+gtag('event',ev,{{link_url:h,link_text:(a.textContent||'').trim().slice(0,100),page_path:location.pathname,transport_type:'beacon'}});}});
+</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
